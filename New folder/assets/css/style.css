@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap');
+
+
+:root{
+    --primary: #dd042b;
+    --text-font-family: "Yantramanav", sans-serif;
+}
+*, *::after, *::before{
+    transition: .1s;
+}
+.text-primary{
+    color: var(--primary) !important;
+}
+body, body p{
+    /* font-size: 14px; */
+    font-family: var(--text-font-family);
+}
+.header-top {
+    line-height: 50px;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+}
+.header-top p, 
+.header-top li {
+    font-size: 16px;
+}
+.header-bottom a:hover ,
+.header-bottom a.active ,
+.header-top .social-links a:hover{
+    color: var(--primary) !important;
+}
